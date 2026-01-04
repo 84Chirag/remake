@@ -1,0 +1,8 @@
+Index Page - Done
+Category Page - Done
+Brand Page - Done
+Cart Page - Done
+Product Detail Page - Done
+Contact Page - Done
+index Modal - Done
+Get Quote Modal - Done
